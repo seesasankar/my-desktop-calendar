@@ -8,6 +8,5 @@ This project is built upon the open-source templates provided by [Nasha Wanich](
 * **Component UI:** [little-calendar](https://github.com/nasha-wanich/little-calendar)
 
 ## 🎨 My Customizations
-* **Custom Typography:** Integrated the indie pixel font `Pixeboy`.
 * **UI Re-theme:** Overhauled the base stylesheet with a custom pastel palette (`#D67C91`).
 * **Component Modifications:** Re-engineered the header badge ("Saie's Calendar") using custom CSS borders.
